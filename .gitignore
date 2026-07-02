@@ -1,0 +1,7 @@
+# high-res source images exported from Figma (not needed for the site)
+assets/img/_src/
+
+# system / editor
+.DS_Store
+.vercel
+node_modules/
